@@ -16,7 +16,7 @@ Welcome to the CozyGame wiki!
 # NOTES
 
 * Basics
-** 4 player couch co-op
+  * 4 player couch co-op
 * Camera
   * We would like dynamic split-screen
 * Fog of war
