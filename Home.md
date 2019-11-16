@@ -18,12 +18,12 @@ Welcome to the CozyGame wiki!
 * Basics
 ** 4 player couch co-op
 * Camera
-** We would like dynamic split-screen
+  * We would like dynamic split-screen
 * Fog of war
-** Outdoor we want to show zombies within a simple range of each player
-** Indoor we want to show zombies within a range of players but only when they have line of sight
-** We want to visualize the part of the level in which zombies can be seen (suggestion is "foggy" areas rendered in greyscale)
+  * Outdoor we want to show zombies within a simple range of each player
+  * Indoor we want to show zombies within a range of players but only when they have line of sight
+  * We want to visualize the part of the level in which zombies can be seen (suggestion is "foggy" areas rendered in greyscale)
 * Colony
-** Long-term, we would like a colony from which you choose missions
+  * Long-term, we would like a colony from which you choose missions
 * Zombies
-** Do you become pinned when a zombie attacks you? Do you fall when out of health? Combine with poison/bite?
+  * Do you become pinned when a zombie attacks you? Do you fall when out of health? Combine with poison/bite?
