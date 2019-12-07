@@ -27,3 +27,4 @@ Welcome to the CozyGame wiki!
   * Long-term, we would like a colony from which you choose missions
 * Zombies
   * Do you become pinned when a zombie attacks you? Do you fall when out of health? Combine with poison/bite?
+  * Different kinds of special zombies
